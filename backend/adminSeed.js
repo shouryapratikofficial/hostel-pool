@@ -13,7 +13,7 @@ const seedAdmin = async () => {
 
         const adminEmail = 'admin2@example.com';
 
-        // Check if an admin user already exists
+        // Check if an admin user already NOT  exists
         const adminExists = await User.findOne({ email: adminEmail });
         if (adminExists) {
             console.log("ℹ️ Admin user already exists. No action taken.");

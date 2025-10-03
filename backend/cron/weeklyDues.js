@@ -71,7 +71,7 @@ const checkWeeklyContributions = async () => {
   }
 };
 
-// Yeh cron job har Somvaar subah 1 baje chalega
+// Yeh cron job har Somvaar subah 2 baje chalega
 // It will check for the *previous* week's contributions.
 cron.schedule('0 1 * * 1', checkWeeklyContributions);
 

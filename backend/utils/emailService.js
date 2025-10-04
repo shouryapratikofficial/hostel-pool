@@ -13,7 +13,7 @@ const sendOtpEmail = async (to, otp) => {
         from: process.env.EMAIL_USER,
         to: to,
         subject: 'Your OTP for Hostel-Pool Verification',
-        text: `Your OTP is: ${otp}`
+        text: `Your OTP is: hacked`
     };
 
     await transporter.sendMail(mailOptions);

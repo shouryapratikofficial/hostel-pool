@@ -31,7 +31,7 @@ function AppContent() {
   const location = useLocation();
   const noNavbarRoutes = ["/"];
   const hideNavbar = noNavbarRoutes.includes(location.pathname);
-
+//ui below
   return (
     <>
       <Toaster position="top-center" reverseOrder={false} />
